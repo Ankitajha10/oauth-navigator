@@ -1,0 +1,1 @@
+{"name":"oauth-navigator","private":true,"type":"module","scripts":{"build":"python scripts/build.py","test":"node --test test.mjs"}}
